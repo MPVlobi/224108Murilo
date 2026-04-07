@@ -1,0 +1,9 @@
+.em-estoque {
+  color: green;
+  font-weight: bold;
+}
+
+.sem-estoque {
+  color: red;
+  font-weight: bold;
+}

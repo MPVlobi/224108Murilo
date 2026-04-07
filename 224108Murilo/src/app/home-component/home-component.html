@@ -1,0 +1,10 @@
+<h1>Mesozoico Store</h1>
+
+<button (click)="toggleBanner()">
+  {{ showBanner ? 'Ocultar Banner' : 'Mostrar Banner' }}
+</button>
+
+<div *ngIf="showBanner" class="banner">
+  <h2>☄️🦖 Promoção De Extinção de Estoque!🦕☄️</h2>
+  <p>Aproveite nossos descontos devastadores</p>
+</div>

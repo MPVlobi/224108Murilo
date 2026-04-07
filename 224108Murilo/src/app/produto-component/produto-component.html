@@ -1,0 +1,15 @@
+<div *ngFor="let produto of produtos" class="card">
+  <img [src]="produto.imagem" [alt]="produto.nome" class="produto-img">
+  <h2>{{ produto.nome }}</h2>
+  <p>{{ produto.descricao }}</p>
+  <p><strong>Preço:</strong> R$ {{ produto.preco }}</p>
+  <p><strong>Quantidade em estoque:</strong> {{ produto.quantidade }}</p>
+
+  <button
+    (click)="comprar(produto.id)"
+    [disabled]="!produto.emEstoque"
+    [ngClass]="{ 'btn-desabilitado': !produto.emEstoque }"
+  >
+    Comprar
+  </button>
+</div>
